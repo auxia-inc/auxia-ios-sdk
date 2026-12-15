@@ -1,0 +1,14 @@
+Auxia Mobile SDK License v1
+
+https://docs.auxia.io/legal/mobile-sdk-license-v1
+
+Copyright (c) 2026 Auxia Inc. All rights reserved.
+
+- Use of this SDK, in source or binary form, is permitted only to enable use of the Auxia platform by customers of Auxia Inc.
+- Customers may include the SDK in their mobile apps and distribute it to end users as part of those apps.
+- Any other redistribution, sale or sublicensing of the SDK is not permitted without Auxia's prior written permission.
+- You may not modify, reverse engineer or decompile the SDK, except to the extent applicable law prohibits this restriction.
+- The name Auxia may not be used to endorse or promote products derived from this software without Auxia's prior written permission.
+- If you are not a customer of Auxia Inc., you are not authorized to access, download or use this SDK.
+
+THIS SOFTWARE IS PROVIDED BY AUXIA INC. "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE, ARE DISCLAIMED. IN NO EVENT SHALL AUXIA INC. BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
