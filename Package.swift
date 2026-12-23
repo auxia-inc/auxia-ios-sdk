@@ -1,5 +1,5 @@
 // swift-tools-version: 6.2
-// The Auxia iOS SDK 0.0.1, as a prebuilt Auxia.xcframework. See README.md.
+// The Auxia iOS SDK 0.0.2, as a prebuilt Auxia.xcframework. See README.md.
 import PackageDescription
 
 let package = Package(
@@ -9,8 +9,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Auxia",
-            url: "https://github.com/auxia-inc/auxia-ios-sdk/releases/download/0.0.1/Auxia.xcframework.zip",
-            checksum: "f7c8c3e8ad4f2988ad3cbff60567fe207841e16044e3e76b9e07c252c30ecad8"
+            url: "https://github.com/auxia-inc/auxia-ios-sdk/releases/download/0.0.2/Auxia.xcframework.zip",
+            checksum: "e6d614c0686f8501dec5f229a0d9da7d7bdcdec2d70782c6ea1ddb84bc57645e"
         ),
     ]
 )

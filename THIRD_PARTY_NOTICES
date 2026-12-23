@@ -4,7 +4,7 @@ Auxia.xcframework includes surface-page.js, which bundles the software below. Ea
 license header in that file.
 
 ================================================================================
-DOMPurify 3.4.18
+DOMPurify 3.5.0
 (c) Cure53 and other contributors
 https://github.com/cure53/DOMPurify
 Offered under the Apache License 2.0 or the Mozilla Public License 2.0. Auxia uses it under the

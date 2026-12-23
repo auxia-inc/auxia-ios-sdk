@@ -17,13 +17,13 @@ Auxia team.
 
 In Xcode, choose **File > Add Package Dependencies…** and enter
 `https://github.com/auxia-inc/auxia-ios-sdk`. Choose the dependency rule **Exact Version**, enter
-`0.0.1`, and add the `Auxia` library to your app's target.
+`0.0.2`, and add the `Auxia` library to your app's target.
 
 In a `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/auxia-inc/auxia-ios-sdk", exact: "0.0.1"),
+    .package(url: "https://github.com/auxia-inc/auxia-ios-sdk", exact: "0.0.2"),
 ],
 // and in your target:
 dependencies: [.product(name: "Auxia", package: "auxia-ios-sdk")],

@@ -2,6 +2,10 @@
 
 What each release of the Auxia iOS SDK changes for an app, newest first.
 
+## [0.0.2] - 2026-12-23
+
+- Updated the bundled DOMPurify to 3.5.0.
+
 ## [0.0.1] - 2026-12-15
 
 The first release: a prebuilt `Auxia.xcframework` for iOS 16 and later, for apps built with Xcode
