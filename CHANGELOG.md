@@ -2,6 +2,10 @@
 
 What each release of the Auxia iOS SDK changes for an app, newest first.
 
+## [0.1.0] - 2026-12-29
+
+- No changes for iOS. This version keeps the iOS and Android SDKs on the same version number.
+
 ## [0.0.2] - 2026-12-23
 
 - Updated the bundled DOMPurify to 3.5.0.
